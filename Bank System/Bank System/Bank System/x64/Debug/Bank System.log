@@ -1,0 +1,77 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (Bank System.vcxproj, BankSystem.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Source.cpp
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsString.h(35,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsString.h(60,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsString.h(85,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsString.h(128,15): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsString.h(129,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsString.h(206,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsString.h(247,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsString.h(264,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsString.h(323,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(17,14): warning C4091: 'static ': ignored on left of 'ClsBankClient::enMode' when no variable is declared
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(171,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(623,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(633,12): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(634,9): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(656,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(666,12): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(667,9): warning C4244: '-=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(697,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(723,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(724,11): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsUtil.h(11,14): warning C4091: 'static ': ignored on left of 'clsUtil::enCharType' when no variable is declared
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsCurrency.h(60,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsCurrency.h(421,59): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsUsers.h(512,1): warning C4715: 'ClsUsers::Fuser': not all control paths return a value
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsUsers.h(123,1): warning C4715: 'ClsUsers::FU': not all control paths return a value
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsFindClient.h(373,1): warning C4715: 'ClsBankClient::counter': not all control paths return a value
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsCurrency.h(167,1): warning C4715: 'ClsCurrency::counter': not all control paths return a value
+C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\Bank System\ClsCurrency.h(197,1): warning C4715: 'ClsCurrency::counterc': not all control paths return a value
+  Bank System.vcxproj -> C:\Users\mm639\OneDrive\Desktop\Bank System\Bank System\x64\Debug\Bank.exe

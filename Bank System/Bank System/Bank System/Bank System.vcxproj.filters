@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Core">
+      <UniqueIdentifier>{9412a482-34a7-47ba-a0e5-c67b7e09db2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Lib">
+      <UniqueIdentifier>{5a207006-92f7-44ff-b9db-38500bf372b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens">
+      <UniqueIdentifier>{8afa28b1-589d-425b-9c6e-f2cb9f248ecf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\core.cpp">
+      <UniqueIdentifier>{1f8309ee-49e1-4a95-9a8b-865f8b7955a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Lib.cpp">
+      <UniqueIdentifier>{5a73c1d9-999b-42f3-9b02-0bc9fc37cb65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Screens.cpp">
+      <UniqueIdentifier>{5efaf976-3c50-403c-a30b-91f919492447}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CC.cpp">
+      <Filter>Source Files\core.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="cccc.cpp">
+      <Filter>Source Files\core.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ClsLogin.cpp">
+      <Filter>Source Files\core.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="DDD.cpp">
+      <Filter>Source Files\core.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ClsDate.cpp">
+      <Filter>Source Files\Lib.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="clsInputValidate.cpp">
+      <Filter>Source Files\Lib.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ClsString.cpp">
+      <Filter>Source Files\Lib.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ClsPerson.cpp">
+      <Filter>Source Files\Lib.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ClsUsers.cpp">
+      <Filter>Source Files\Screens.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ClsMainScreen.cpp">
+      <Filter>Source Files\Screens.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ClsGlobl.cpp">
+      <Filter>Source Files\Screens.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ClsFindClient.cpp">
+      <Filter>Source Files\Screens.cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ClsCurrency.cpp">
+      <Filter>Source Files\Screens.cpp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CC.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="cccc.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="ClsLogin.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="DDD.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="ClsDate.h">
+      <Filter>Header Files\Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="clsInputValidate.h">
+      <Filter>Header Files\Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="ClsPerson.h">
+      <Filter>Header Files\Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="ClsString.h">
+      <Filter>Header Files\Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="ClsUtil.h">
+      <Filter>Header Files\Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="ClsCurrency.h">
+      <Filter>Header Files\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="ClsFindClient.h">
+      <Filter>Header Files\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="ClsMainScreen.h">
+      <Filter>Header Files\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="ClsUsers.h">
+      <Filter>Header Files\Screens</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
